@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+
+sqlalchemy >= 2.0
+asyncpg
+alembic
+
+pydantic
+pydantic-settings
+
+python-jose
+passlib[bcrypt]
+
+redis
+opensearch-py
+
+httpx
+python-dotenv
+
+boto3

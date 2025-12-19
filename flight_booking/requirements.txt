@@ -1,0 +1,13 @@
+# Web framework
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+asyncpg
+alembic
+
+# Validation & settings
+pydantic                # validate và parse dữ liệu
+python-dotenv           # đọc file .env
+pydantic-settings       # quản lý config ứng dụng
