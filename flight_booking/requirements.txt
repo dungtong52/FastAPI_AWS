@@ -11,3 +11,7 @@ alembic
 pydantic                # validate và parse dữ liệu
 python-dotenv           # đọc file .env
 pydantic-settings       # quản lý config ứng dụng
+
+# Security
+python-jose[cryptography]
+passlib[bcrypt]
